@@ -1,0 +1,18 @@
+{
+  "name": "plagiarism-checker-x",
+  "version": "1.0.0",
+  "description": "Check text and files for plagiarism and AI-written content with Plagiarism Checker X, paid from your Plagiarism Checker X plan words.",
+  "author": {
+    "name": "Plagiarism Checker X",
+    "url": "https://plagiarismcheckerx.com"
+  },
+  "homepage": "https://plagiarismcheckerx.com",
+  "license": "MIT",
+  "keywords": [
+    "plagiarism",
+    "ai-detection",
+    "writing",
+    "originality"
+  ],
+  "privacyPolicyUrl": "https://plagiarismcheckerx.com/privacy-policy"
+}

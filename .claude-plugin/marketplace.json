@@ -1,0 +1,15 @@
+{
+  "name": "plagiarism-checker-x",
+  "description": "Plagiarism Checker X plugins for Claude Code.",
+  "owner": {
+    "name": "Plagiarism Checker X",
+    "url": "https://plagiarismcheckerx.com"
+  },
+  "plugins": [
+    {
+      "name": "plagiarism-checker-x",
+      "source": "./",
+      "description": "Check text and files for plagiarism and AI-written content with Plagiarism Checker X."
+    }
+  ]
+}
